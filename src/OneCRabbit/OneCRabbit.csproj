@@ -8,7 +8,9 @@
     <AssemblyName>OneCRabbit</AssemblyName>
     <Net48Platform Condition="'$(Net48Platform)' == ''">x64</Net48Platform>
     <PlatformTarget Condition="'$(TargetFramework)' == 'net48'">$(Net48Platform)</PlatformTarget>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
     <ComVisible>false</ComVisible>
     <SignAssembly Condition="Exists('$(MSBuildThisFileDirectory)OneCRabbit.snk')">true</SignAssembly>
     <AssemblyOriginatorKeyFile Condition="Exists('$(MSBuildThisFileDirectory)OneCRabbit.snk')">OneCRabbit.snk</AssemblyOriginatorKeyFile>

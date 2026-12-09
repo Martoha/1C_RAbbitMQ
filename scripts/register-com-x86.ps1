@@ -6,6 +6,7 @@ if (-not (Test-Path $dll)) {
 }
 
 $regasm = Join-Path $env:WINDIR "Microsoft.NET\Framework\v4.0.30319\regasm.exe"
+& $regasm $dll /unregister /codebase
 & $regasm $dll /codebase
 if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
